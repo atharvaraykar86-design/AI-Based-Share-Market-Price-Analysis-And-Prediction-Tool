@@ -50,4 +50,4 @@ python app.py
 
 ## Developer
 Atharva Raykar  
-AI/ML | Python Developer | Backend Developer
+Aspiring Software Support Professional |
